@@ -1,0 +1,23 @@
+# Root level ignores
+.DS_Store
+*.log
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Dependencies
+deps/
+node_modules/
+
+# Build outputs
+dist/
+build/
+*.pyc
+__pycache__/
+
